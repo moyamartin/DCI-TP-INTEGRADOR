@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"33-21082025-073214";"";
+"REFERENCE";"2005280060";"";
+"TraceParts.PartTitle";"Easy-On";"";
+"TraceParts.InstanceId";"33-21082025-073214D59C9S986BH137E5MGNILVK1S";"";
+"SUPPLIER";"Molex";"";
+"DESIGN";"Easy-On FFC/FPC Connector, 1.00mm Pitch, FD19 Series, Right-Angle, Bottom Contact, 1.90mm Height, 6 Circuits, Gold over Nickel Plating";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.7";"";

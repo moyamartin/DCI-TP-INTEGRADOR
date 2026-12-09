@@ -1,0 +1,235 @@
+Cmp-Mod V01 Created by PcbNew   date = 2026-12-09T20:38:01-0300
+
+BeginCmp
+TimeStamp = 3b397f47-feae-48de-b989-92ae34432409
+Path = /3cb0bb62-c0bc-4fa3-94c9-df4ab07df8cb
+Reference = U2;
+ValeurCmp = SN74LVC1T45DCK;
+IdModule  = Library:TSOT-23-6_HandSoldering_JLCPCB;
+EndCmp
+
+BeginCmp
+TimeStamp = b4292dd1-ea73-4c83-89f2-dcd0943f38b1
+Path = /4ca8156a-7dec-48a4-b41b-111dab90e82b
+Reference = C2;
+ValeurCmp = 1n;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 10e95952-35fa-4c03-a2dc-2b895c3a9063
+Path = /78d5fdb4-9356-41b9-9ddc-da512732fa80
+Reference = H1;
+ValeurCmp = MountingHole;
+IdModule  = MountingHole:MountingHole_2.1mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 1515e562-4393-4935-be80-2a4e9b7d9cc5
+Path = /3734ddca-6e2b-4556-8959-113d2cb65722
+Reference = R1;
+ValeurCmp = 178k;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 1b4c8f26-5d95-4928-b6cb-66519c93cd4a
+Path = /e2bef58d-7cbe-4010-82fd-bdf845380a99
+Reference = FID1;
+ValeurCmp = Fiducial;
+IdModule  = Fiducial:Fiducial_1mm_Mask2mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 1be4cb48-77a6-482d-8177-d0968a94c497
+Path = /36d506c7-de4f-4b50-b009-fd799be81ed3
+Reference = U3;
+ValeurCmp = MAX30101EFD+T;
+IdModule  = MAX30101EFD-T:21-1048F_F143A5&plus_1_MXM;
+EndCmp
+
+BeginCmp
+TimeStamp = 22535495-0bdf-4caf-96fa-e920dbdfef86
+Path = /4fbe76cc-83f6-412a-9f27-4e48e3b1bb3e
+Reference = C1;
+ValeurCmp = 1u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 24948519-aa07-48b8-b355-6446f5d4aaf2
+Path = /5b5d1cd6-7eb8-47e8-ac96-89cff42b4cef
+Reference = D1;
+ValeurCmp = 3V3 LED;
+IdModule  = LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 27a412ed-0fed-40f0-8083-e52d003978db
+Path = /c89fae14-81ba-42e9-bb58-08c31717b92e
+Reference = R7;
+ValeurCmp = 1.5k;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 2dec5ca2-dca7-424e-b37f-f49f800bf735
+Path = /e3c5e09b-994c-4c71-bc47-402662f98da7
+Reference = FID2;
+ValeurCmp = Fiducial;
+IdModule  = Fiducial:Fiducial_1mm_Mask2mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 389eab75-6251-41e5-8e1a-1c4cf91701ba
+Path = /1ca682cc-18de-4379-a990-073a26ccef7b
+Reference = TP1;
+ValeurCmp = TestPoint;
+IdModule  = TestPoint:TestPoint_JLCPCB_Pad_D1.0mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 4dee1968-6d33-42b6-97a1-7b20f180e136
+Path = /61c67e27-abf7-4a70-93bb-e481debfaf18
+Reference = TP3;
+ValeurCmp = TestPoint;
+IdModule  = TestPoint:TestPoint_JLCPCB_Pad_D1.0mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 5aa481a0-98d5-4d55-8ea7-f584941818d9
+Path = /a4753268-cdbe-4fbd-8644-8e4f99c50483
+Reference = D2;
+ValeurCmp = 5V LED;
+IdModule  = LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 6df1fd9b-784f-4f61-9497-6735d59e644c
+Path = /d1f5c232-122e-4025-b3f5-deea335bcf9f
+Reference = R5;
+ValeurCmp = 4.7k;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 74c49ef9-9dcc-4738-b545-181385456fd7
+Path = /bb56f436-be1f-4067-9328-de51bcfb67f2
+Reference = FID3;
+ValeurCmp = Fiducial;
+IdModule  = Fiducial:Fiducial_1mm_Mask2mm;
+EndCmp
+
+BeginCmp
+TimeStamp = 84ba756e-0ee3-49e4-8713-e5ffdbaea6f6
+Path = /9416baf4-a4b3-44dd-916b-301b4cbd7405
+Reference = C7;
+ValeurCmp = 0.1u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 8d0311cf-68e3-44c3-80e8-50286d86eba7
+Path = /f23c0571-86b7-4d3d-b975-5aacebc39e49
+Reference = R6;
+ValeurCmp = 560;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = 9fb7ac8d-aba7-48b5-ab8f-ac124082f9bc
+Path = /e68107ab-5d56-4d6a-be43-cf4f8390efab
+Reference = R2;
+ValeurCmp = 4.7k;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = a2dcc592-8aa5-49b0-b131-807905b48b5f
+Path = /e27d6d24-d370-461c-8135-ad9b05fc8bcf
+Reference = R3;
+ValeurCmp = 4.7k;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = a5675a42-19ea-46ba-864d-7fef7dbfbbce
+Path = /8d6f0d76-c22b-48d1-a684-7cd6b56eab89
+Reference = R4;
+ValeurCmp = 4.7k;
+IdModule  = Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = a6436ce6-10c1-4673-864c-b639798e4bbe
+Path = /1fab6227-d7ea-4655-bdca-d5e50a7981d5
+Reference = C4;
+ValeurCmp = 10u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = a6b2e0f7-be25-43a1-ab3b-5e9adcbb0698
+Path = /36e05632-58d4-43f6-8fbd-633f4e518784
+Reference = U4;
+ValeurCmp = SPX3819M5-L-1-8;
+IdModule  = Package_TO_SOT_SMD:SOT-23-5;
+EndCmp
+
+BeginCmp
+TimeStamp = a7f90406-947b-4d0b-a1bc-a1ad4286cd38
+Path = /10cebc89-bb63-408f-8253-5ca09a2feee9
+Reference = U1;
+ValeurCmp = PCA9306DP;
+IdModule  = Package_SO:TSSOP-8_3x3mm_P0.65mm;
+EndCmp
+
+BeginCmp
+TimeStamp = bc10db4f-c420-43cc-8247-d3535f75ad04
+Path = /3482ebbc-3d01-4653-9df7-e0ce1d438a5f
+Reference = J1;
+ValeurCmp = Conn_01x06;
+IdModule  = Connector_FFC-FPC:Molex_200528-0060_1x06-1MP_P1.00mm_Horizontal;
+EndCmp
+
+BeginCmp
+TimeStamp = c6b02911-6311-4bf8-b0cc-2dd2325ff0b3
+Path = /e04c6382-18f8-43c5-8834-090a6cdcf5cf
+Reference = C6;
+ValeurCmp = 4.7u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = dfc0a6dc-6d80-40f2-a950-b01f462f22c6
+Path = /dcb4686c-452c-49c8-aaa6-40b2d287417f
+Reference = TP2;
+ValeurCmp = TestPoint;
+IdModule  = TestPoint:TestPoint_JLCPCB_Pad_D1.0mm;
+EndCmp
+
+BeginCmp
+TimeStamp = ea0c35dc-4d36-4fd6-b533-84713313c8a4
+Path = /c8b753db-6a10-4d0c-8293-46804d12b5dc
+Reference = C8;
+ValeurCmp = 10u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = f6c3e692-36ac-42c2-956f-02424006bace
+Path = /45055200-5025-4993-be9a-9e835036a046
+Reference = C3;
+ValeurCmp = 10u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+BeginCmp
+TimeStamp = fef5dcec-2a3c-4a50-96f5-54d931d410fb
+Path = /f82a72bc-21f6-44a0-adc3-8ae6183ce2ac
+Reference = C5;
+ValeurCmp = 0.1u;
+IdModule  = Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;
+EndCmp
+
+EndListe

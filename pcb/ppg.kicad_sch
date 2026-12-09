@@ -6,11 +6,119 @@
 	(paper "A4")
 	(title_block
 		(title "Replica Modulo PPG MikroE")
-		(date "2026-11-26")
+		(date "2026-12-09")
+		(rev "A")
 		(comment 1 "Author: Martin Moya <moyamartin1@gmail.com>")
 		(comment 2 "License: CERN-OHL-P V2")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -391,6 +499,189 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2315,6 +2606,18 @@
 		(uuid 75a3c495-2469-4d4d-a1ab-ffb2e3814ae9)
 	)
 	(rectangle
+		(start 208.28 49.53)
+		(end 243.84 95.25)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 803998de-c1e3-4440-b947-95081d6c6a5f)
+	)
+	(rectangle
 		(start 34.29 72.39)
 		(end 113.03 158.75)
 		(stroke
@@ -2400,6 +2703,22 @@
 		)
 		(uuid "ccf5a186-0bac-4a47-8a9d-c1e1125f1ae9")
 	)
+	(text "Debug LEDs"
+		(exclude_from_sim no)
+		(at 214.63 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f53def7a-3e39-4d08-af9d-3af438d9c306")
+	)
+	(junction
+		(at 120.65 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0cea031e-f1c7-4b7d-a915-edb7babfa3c5")
+	)
 	(junction
 		(at 177.8 105.41)
 		(diameter 0)
@@ -2411,6 +2730,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a28a705-0be8-47a1-bfcf-deaca10d4681")
+	)
+	(junction
+		(at 125.73 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a6c3762-75cd-4ec7-ad7f-616a229d74c8")
 	)
 	(junction
 		(at 52.07 40.64)
@@ -2549,6 +2874,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e629a546-d754-4009-8a30-2a168d88bfe9")
+	)
+	(junction
+		(at 100.33 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6ed2fc8-9d8d-417c-8329-105c0030fa53")
 	)
 	(junction
 		(at 148.59 119.38)
@@ -2700,6 +3031,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 109.22) (xy 129.54 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1959d194-8313-465b-a3ef-8574c383ecc2")
+	)
+	(wire
+		(pts
 			(xy 68.58 57.15) (xy 78.74 57.15)
 		)
 		(stroke
@@ -2810,6 +3151,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 63.5) (xy 219.71 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d8f3b8-36d4-40d5-8673-d4b1c6e8c896")
+	)
+	(wire
+		(pts
 			(xy 187.96 119.38) (xy 171.45 119.38)
 		)
 		(stroke
@@ -2847,6 +3198,16 @@
 			(type default)
 		)
 		(uuid "44d04e4a-88b9-45c3-9bb8-d404445d8b9c")
+	)
+	(wire
+		(pts
+			(xy 232.41 83.82) (xy 232.41 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47955105-165a-4260-8403-fab23163056e")
 	)
 	(wire
 		(pts
@@ -2990,7 +3351,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 119.38) (xy 148.59 119.38)
+			(xy 91.44 119.38) (xy 120.65 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3160,6 +3521,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 73.66) (xy 219.71 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ceabe14-b365-424c-9f3c-a3c32aae6713")
+	)
+	(wire
+		(pts
 			(xy 198.12 121.92) (xy 171.45 121.92)
 		)
 		(stroke
@@ -3240,6 +3611,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 63.5) (xy 232.41 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b783f15f-76c0-4de6-92d4-f8c0a163bf88")
+	)
+	(wire
+		(pts
 			(xy 163.83 59.69) (xy 163.83 62.23)
 		)
 		(stroke
@@ -3260,7 +3641,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 121.92) (xy 138.43 121.92)
+			(xy 91.44 121.92) (xy 125.73 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3440,13 +3821,23 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 109.22) (xy 129.54 109.22)
+			(xy 91.44 109.22) (xy 100.33 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e53828b3-fbff-4bf3-999a-8bf65b70ef1e")
+	)
+	(wire
+		(pts
+			(xy 232.41 73.66) (xy 232.41 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d41404-7a61-4f1f-b7df-636e0e5f1a79")
 	)
 	(wire
 		(pts
@@ -3520,6 +3911,26 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 121.92) (xy 138.43 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3307581-b988-4ec7-8c79-324b2d3bcbba")
+	)
+	(wire
+		(pts
+			(xy 219.71 83.82) (xy 219.71 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51cc675-2cdb-4ce9-b51d-dd18ab999e1f")
+	)
+	(wire
+		(pts
 			(xy 52.07 35.56) (xy 52.07 40.64)
 		)
 		(stroke
@@ -3540,6 +3951,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 119.38) (xy 148.59 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd759198-f2ad-43f7-ad6e-757abd099f2a")
+	)
+	(wire
+		(pts
 			(xy 233.68 111.76) (xy 237.49 111.76)
 		)
 		(stroke
@@ -3547,95 +3968,6 @@
 			(type default)
 		)
 		(uuid "fd94e80d-0f65-4ca8-a9c4-39f8d18601a0")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 177.8 128.27 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0827a94a-c524-4ab4-9acf-878f047848ac")
-		(property "Reference" "C4"
-			(at 173.99 126.9999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 173.99 129.5399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 176.8348 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL10A106MA8NRNC_Spec.pdf"
-			(at 177.8 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized ceramic capacitor"
-			(at 177.8 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "manf#" "CL10A106MA8NRNC"
-			(at 177.8 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "digikey#" "1276-1869-1-ND"
-			(at 177.8 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "29397626-3aae-4909-bfcc-d09b0b442a68")
-		)
-		(pin "2"
-			(uuid "1cd13d87-0ff2-437e-9a4d-c25a8e3b7f62")
-		)
-		(instances
-			(project "ppg"
-				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -3934,6 +4266,294 @@
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 219.71 86.36 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1541c796-d869-42e6-aeaa-a3b60ccd33cf")
+		(property "Reference" "#PWR018"
+			(at 219.71 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 219.7099 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 219.71 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7697db05-a262-4368-9a00-67b7f8273be3")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 125.73 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ca682cc-18de-4379-a990-073a26ccef7b")
+		(property "Reference" "TP1"
+			(at 127.508 118.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 127.508 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_JLCPCB_Pad_D1.0mm"
+			(at 130.81 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 130.81 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 125.73 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bf76ad37-2aaa-4647-a745-a3b5f70e13e2")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 177.8 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1fab6227-d7ea-4655-bdca-d5e50a7981d5")
+		(property "Reference" "C4"
+			(at 181.61 126.9999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 181.61 129.5399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 178.7652 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X5R_4V-TO-50V"
+			(at 177.8 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "SURFACE MOUNT MULTILAYER CERAMIC CAPACITOR"
+			(at 177.8 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "CC0805KRX5R7BB106"
+			(at 177.8 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey#" "311-3502-1-ND"
+			(at 177.8 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5ec83ba8-1ac8-4c3c-ac7c-7f8cb45ecc3b")
+		)
+		(pin "2"
+			(uuid "5a8acfff-8a58-4c56-a255-b125ef746150")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 219.71 63.5 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2272f9c9-8a77-4ba9-b564-3f89c307f847")
+		(property "Reference" "#PWR019"
+			(at 219.71 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 219.7101 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 219.71 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53a9b279-24e7-4660-a5d0-ea00bd15a2de")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -4421,7 +5041,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 179.578 110.49 90)
 			(effects
 				(font
@@ -4430,7 +5050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
 			(at 177.8 110.49 0)
 			(effects
 				(font
@@ -4448,7 +5068,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "RMCF0603FT178K"
+		(property "manf#" "CR0805-FX-1783ELF"
 			(at 177.8 110.49 0)
 			(effects
 				(font
@@ -4457,7 +5077,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "RMCF0603FT178KCT-ND"
+		(property "digikey#" "118-CR0805-FX-1783ELFCT-ND"
 			(at 177.8 110.49 0)
 			(effects
 				(font
@@ -4507,7 +5127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Library:TSOT-23-6_HandSoldering_JLCPCB"
 			(at 161.29 83.82 0)
 			(effects
 				(font
@@ -4534,7 +5154,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "SN74LVC1T45DCKR"
+		(property "manf#" "SN74LVC1T45DBVR"
 			(at 161.29 72.39 0)
 			(effects
 				(font
@@ -4543,7 +5163,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "296-16844-1-ND"
+		(property "digikey#" "296-16843-1-ND"
 			(at 161.29 72.39 0)
 			(effects
 				(font
@@ -4607,7 +5227,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 89.8652 54.61 0)
 			(effects
 				(font
@@ -4616,7 +5236,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/40176/tmcj.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X5R_4V-TO-50V"
 			(at 88.9 50.8 0)
 			(effects
 				(font
@@ -4625,7 +5245,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Solid Tantalum Surface Mount Chip Capacitors Molded Case, 0603 Size"
+		(property "Description" "SURFACE MOUNT MULTILAYER CERAMIC CAPACITOR"
 			(at 88.9 50.8 0)
 			(effects
 				(font
@@ -4634,7 +5254,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "TMCJ0J106MTRF"
+		(property "manf#" "CC0805KRX5R7BB106"
 			(at 88.9 50.8 0)
 			(effects
 				(font
@@ -4643,7 +5263,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "718-2355-1-ND"
+		(property "digikey#" "311-3502-1-ND"
 			(at 88.9 50.8 0)
 			(effects
 				(font
@@ -4759,7 +5379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 79.7052 54.61 0)
 			(effects
 				(font
@@ -4768,7 +5388,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_X7R_FT_VW_AUDI"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1007_X8R_ULTRA_150C_SMD"
 			(at 78.74 50.8 0)
 			(effects
 				(font
@@ -4786,7 +5406,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "C0603X102K5RAC3316"
+		(property "manf#" "C0805C102K5HACAUTO"
 			(at 78.74 50.8 0)
 			(effects
 				(font
@@ -4795,7 +5415,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "399-C0603X102K5RAC3316CT-ND"
+		(property "digikey#" "399-C0805C102K5HACAUTOCT-ND"
 			(at 78.74 50.8 0)
 			(effects
 				(font
@@ -4912,7 +5532,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 53.0352 54.61 0)
 			(effects
 				(font
@@ -4939,7 +5559,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "C0603C104K5RACTU"
+		(property "manf#" "C0805C104K5RACTU"
 			(at 52.07 50.8 0)
 			(effects
 				(font
@@ -4948,7 +5568,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "399-C0603C104K5RACTUCT-ND"
+		(property "digikey#" "399-C0805C104K5RACTUCT-ND"
 			(at 52.07 50.8 0)
 			(effects
 				(font
@@ -4973,44 +5593,35 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 53.34 91.44 0)
+		(lib_id "Device:LED")
+		(at 219.71 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "56230a73-ac23-4a0f-9c4e-d8d796116a60")
-		(property "Reference" "C5"
-			(at 57.15 90.1699 0)
+		(uuid "5b5d1cd6-7eb8-47e8-ac96-89cff42b4cef")
+		(property "Reference" "D1"
+			(at 223.52 80.3274 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 57.15 92.7099 0)
+		(property "Value" "3V3 LED"
+			(at 223.52 82.8674 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 54.3052 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
-			(at 53.34 91.44 0)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 219.71 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5018,8 +5629,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Surface Mount Multilayer Ceramic Chip Capacitor"
-			(at 53.34 91.44 0)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1134/LTST-C171GKT.pdf"
+			(at 219.71 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5027,8 +5638,8 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "C0603C104K5RACTU"
-			(at 53.34 91.44 0)
+		(property "Description" "Light emitting diode"
+			(at 219.71 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5036,8 +5647,8 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "399-C0603C104K5RACTUCT-ND"
-			(at 53.34 91.44 0)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 219.71 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5045,33 +5656,51 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "21a97a74-0385-4771-8fbc-e3ca1941059c")
+		(property "manf#" "LTST-C171GKT"
+			(at 219.71 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey#" "160-1423-1-ND"
+			(at 219.71 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "38da68a8-179f-4edb-bf02-844196fb170c")
+			(uuid "34d47c58-ca0e-474e-9418-0bd280d66bbd")
+		)
+		(pin "1"
+			(uuid "0f728dc6-839b-446d-9761-8a253796d974")
 		)
 		(instances
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
-					(reference "C5")
+					(reference "D1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 156.21 39.37 0)
+		(lib_id "Connector:TestPoint")
+		(at 100.33 109.22 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "59866da1-9c7c-46ed-8c9c-84e87217343d")
-		(property "Reference" "H2"
-			(at 158.75 38.0999 0)
+		(uuid "61c67e27-abf7-4a70-93bb-e481debfaf18")
+		(property "Reference" "TP3"
+			(at 102.87 104.6479 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5079,8 +5708,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 158.75 40.6399 0)
+		(property "Value" "TestPoint"
+			(at 102.87 107.1879 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5088,8 +5717,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.1mm"
-			(at 156.21 39.37 0)
+		(property "Footprint" "TestPoint:TestPoint_JLCPCB_Pad_D1.0mm"
+			(at 105.41 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5098,7 +5727,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 156.21 39.37 0)
+			(at 105.41 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5106,19 +5735,22 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 156.21 39.37 0)
+		(property "Description" "test point"
+			(at 100.33 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
+		)
+		(pin "1"
+			(uuid "f9ec743e-1fd9-444a-b0b4-6fa91223f724")
 		)
 		(instances
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
-					(reference "H2")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -5350,7 +5982,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 150.368 110.49 90)
 			(effects
 				(font
@@ -5359,7 +5991,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
 			(at 148.59 110.49 0)
 			(effects
 				(font
@@ -5377,7 +6009,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "RC0603FR-074K7L"
+		(property "manf#" "CR0805-JW-472ELF"
 			(at 148.59 110.49 0)
 			(effects
 				(font
@@ -5386,7 +6018,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "311-4.70KHRCT-ND"
+		(property "digikey#" "CR0805-JW-472ELFCT-ND"
 			(at 148.59 110.49 0)
 			(effects
 				(font
@@ -5438,7 +6070,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 91.1352 95.25 0)
 			(effects
 				(font
@@ -5465,7 +6097,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "C0603C104K5RACTU"
+		(property "manf#" "C0805C104K5RACTU"
 			(at 90.17 91.44 0)
 			(effects
 				(font
@@ -5474,7 +6106,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "399-C0603C104K5RACTUCT-ND"
+		(property "digikey#" "399-C0805C104K5RACTUCT-ND"
 			(at 90.17 91.44 0)
 			(effects
 				(font
@@ -5493,6 +6125,140 @@
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 232.41 86.36 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "982216d3-18cc-436e-b6ec-fd304db8cfa1")
+		(property "Reference" "#PWR021"
+			(at 232.41 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 232.4099 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 232.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f3d53d60-1b3f-44b9-b842-d591cfa061d8")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 232.41 63.5 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a0496f71-e86b-472a-8140-8cfd9cbde6f4")
+		(property "Reference" "#PWR020"
+			(at 232.41 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 232.4101 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 232.41 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dfd06e55-572c-41ef-a330-a0012e96b046")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -5559,6 +6325,103 @@
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 232.41 80.01 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4753268-cdbe-4fbd-8644-8e4f99c50483")
+		(property "Reference" "D2"
+			(at 236.22 80.3274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "5V LED"
+			(at 236.22 82.8674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 232.41 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1134/LTST-C171GKT.pdf"
+			(at 232.41 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 232.41 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 232.41 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "LTST-C171GKT"
+			(at 232.41 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey#" "160-1423-1-ND"
+			(at 232.41 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d8cf198c-eb90-49fb-abc5-da90eb8a27e2")
+		)
+		(pin "1"
+			(uuid "ee43f1d5-028c-40a2-bfcd-84781245c752")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5893,18 +6756,105 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 43.18 91.44 0)
+		(lib_id "Device:R")
+		(at 232.41 69.85 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(uuid "c89fae14-81ba-42e9-bb58-08c31717b92e")
+		(property "Reference" "R7"
+			(at 229.87 68.5799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 229.87 71.1199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 234.188 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
+			(at 232.41 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 232.41 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "CR0805-FX-1501ELF"
+			(at 232.41 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey#" "CR0805-FX-1501ELFCT-ND"
+			(at 232.41 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d069b37-15c9-4137-8c7b-be6b191e3f7d")
+		)
+		(pin "2"
+			(uuid "14edbfd3-3af9-4cd2-8e2b-0cbfb4b7020b")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 43.18 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cc177fa5-dda1-4a31-a9bb-654f5d4b22e2")
+		(uuid "c8b753db-6a10-4d0c-8293-46804d12b5dc")
 		(property "Reference" "C8"
-			(at 39.37 90.1699 0)
+			(at 46.99 90.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5913,7 +6863,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 39.37 92.7099 0)
+			(at 46.99 92.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5921,8 +6871,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 42.2148 95.25 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 44.1452 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5930,7 +6880,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL10A106MA8NRNC_Spec.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X5R_4V-TO-50V"
 			(at 43.18 91.44 0)
 			(effects
 				(font
@@ -5939,7 +6889,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized ceramic capacitor"
+		(property "Description" "SURFACE MOUNT MULTILAYER CERAMIC CAPACITOR"
 			(at 43.18 91.44 0)
 			(effects
 				(font
@@ -5948,7 +6898,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "CL10A106MA8NRNC"
+		(property "manf#" "CC0805KRX5R7BB106"
 			(at 43.18 91.44 0)
 			(effects
 				(font
@@ -5957,7 +6907,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "1276-1869-1-ND"
+		(property "digikey#" "311-3502-1-ND"
 			(at 43.18 91.44 0)
 			(effects
 				(font
@@ -5967,10 +6917,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "25fd5523-a9f8-44c2-b8d2-9ff3d2ecc924")
+			(uuid "66131af8-d749-4831-85a0-9943aa6ab755")
 		)
 		(pin "2"
-			(uuid "df1e1841-1f51-4cae-8749-10ae17867cb1")
+			(uuid "0b83fdd5-31da-4bc1-8662-07f595fbe0a5")
 		)
 		(instances
 			(project "ppg"
@@ -6073,7 +7023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 140.208 110.49 90)
 			(effects
 				(font
@@ -6082,7 +7032,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
 			(at 138.43 110.49 0)
 			(effects
 				(font
@@ -6100,7 +7050,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "RC0603FR-074K7L"
+		(property "manf#" "CR0805-JW-472ELF"
 			(at 138.43 110.49 0)
 			(effects
 				(font
@@ -6109,7 +7059,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "311-4.70KHRCT-ND"
+		(property "digikey#" "CR0805-JW-472ELFCT-ND"
 			(at 138.43 110.49 0)
 			(effects
 				(font
@@ -6194,6 +7144,72 @@
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 120.65 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dcb4686c-452c-49c8-aaa6-40b2d287417f")
+		(property "Reference" "TP2"
+			(at 122.174 113.792 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 122.428 116.078 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_JLCPCB_Pad_D1.0mm"
+			(at 125.73 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 120.65 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d4928e58-31ad-45d2-bd02-d4743da588dc")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -6294,7 +7310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 103.8352 95.25 0)
 			(effects
 				(font
@@ -6303,7 +7319,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/Chip_Multilayer_CAT2021_MLCC.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 102.87 91.44 0)
 			(effects
 				(font
@@ -6321,7 +7337,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "GRM188R61E475KE11D"
+		(property "manf#" "C0805C475K4RACTU"
 			(at 102.87 91.44 0)
 			(effects
 				(font
@@ -6330,7 +7346,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "490-7203-1-ND"
+		(property "digikey#" "399-C0805C475K4RACTUCT-ND"
 			(at 102.87 91.44 0)
 			(effects
 				(font
@@ -6382,7 +7398,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 199.898 110.49 90)
 			(effects
 				(font
@@ -6391,7 +7407,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
 			(at 198.12 110.49 0)
 			(effects
 				(font
@@ -6409,7 +7425,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "RC0603FR-074K7L"
+		(property "manf#" "CR0805-JW-472ELF"
 			(at 198.12 110.49 0)
 			(effects
 				(font
@@ -6418,7 +7434,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "311-4.70KHRCT-ND"
+		(property "digikey#" "CR0805-JW-472ELFCT-ND"
 			(at 198.12 110.49 0)
 			(effects
 				(font
@@ -6662,7 +7678,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 189.738 110.49 90)
 			(effects
 				(font
@@ -6671,7 +7687,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
 			(at 187.96 110.49 0)
 			(effects
 				(font
@@ -6689,7 +7705,7 @@
 				(hide yes)
 			)
 		)
-		(property "manf#" "RC0603FR-074K7L"
+		(property "manf#" "CR0805-JW-472ELF"
 			(at 187.96 110.49 0)
 			(effects
 				(font
@@ -6698,7 +7714,7 @@
 				(hide yes)
 			)
 		)
-		(property "digikey#" "311-4.70KHRCT-ND"
+		(property "digikey#" "CR0805-JW-472ELFCT-ND"
 			(at 187.96 110.49 0)
 			(effects
 				(font
@@ -6724,7 +7740,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 219.71 111.76 90)
+		(at 219.71 114.3 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6733,73 +7749,6 @@
 		(dnp no)
 		(uuid "eaf8eb46-7cf6-4fb2-aea5-8db94712599e")
 		(property "Reference" "#PWR011"
-			(at 223.52 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 215.9 111.7599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 219.71 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f8e270fc-930a-431f-89fb-9b880c16d689")
-		)
-		(instances
-			(project "ppg"
-				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 219.71 114.3 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f57863f0-4040-4542-870d-e3f5f14be3aa")
-		(property "Reference" "#PWR014"
 			(at 223.52 114.3 0)
 			(effects
 				(font
@@ -6808,7 +7757,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3V3"
 			(at 215.9 114.2999 90)
 			(effects
 				(font
@@ -6835,8 +7784,163 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 219.71 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f8e270fc-930a-431f-89fb-9b880c16d689")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 219.71 69.85 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f23c0571-86b7-4d3d-b975-5aacebc39e49")
+		(property "Reference" "R6"
+			(at 217.17 68.5799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "560"
+			(at 217.17 71.1199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 221.488 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://bourns.com/docs/product-datasheets/cr.pdf?sfvrsn=574d41f6_14"
+			(at 219.71 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 219.71 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "CR0805-FX-5603ELF"
+			(at 219.71 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey#" "118-CR0805-FX-5603ELFCT-ND"
+			(at 219.71 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1c322ef0-4c31-45bb-8eb3-de1d894d05e0")
+		)
+		(pin "2"
+			(uuid "2cf88ddf-6d41-4c3d-9fb6-f8b3ae3aeda5")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 219.71 111.76 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f57863f0-4040-4542-870d-e3f5f14be3aa")
+		(property "Reference" "#PWR014"
+			(at 223.52 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 215.9 111.7599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 219.71 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6851,6 +7955,94 @@
 			(project "ppg"
 				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 53.34 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f82a72bc-21f6-44a0-adc3-8ae6183ce2ac")
+		(property "Reference" "C5"
+			(at 57.15 90.1699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 57.15 92.7099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 54.3052 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
+			(at 53.34 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Surface Mount Multilayer Ceramic Chip Capacitor"
+			(at 53.34 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "C0805C104K5RACTU"
+			(at 53.34 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey#" "399-C0805C104K5RACTUCT-ND"
+			(at 53.34 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2fea13db-527e-4810-9499-a7fd3e038af7")
+		)
+		(pin "2"
+			(uuid "978684fb-18fe-4669-90b0-5223f14b1fe5")
+		)
+		(instances
+			(project "ppg"
+				(path "/455e9339-7ca8-4aaf-888d-856ab6bd1577"
+					(reference "C5")
 					(unit 1)
 				)
 			)
