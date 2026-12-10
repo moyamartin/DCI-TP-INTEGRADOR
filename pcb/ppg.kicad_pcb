@@ -5831,8 +5831,8 @@
 		)
 	)
 	(gr_text "Reglas IPC\n- IPC-2221A - 6.3: Clearance minimo 0.1 mm entre pistas\n- IPC-2221A - 6.3: Clearance minimo 0.5 mm entre pista y el borde del PCB\n- IPC-2221A - 9.1.1: Diametro minimo via\n\nL = a + 2b + c\n\na = 0.3 mm\nb = 0.05 mm\nc = 0.25 mm\n\nEntonces L = 0.65 mm\n- Pistas externas - IPC 2221A (6.2)\n- Espaciado minimo entre pistas 0.1 mm\n- Grilla de 0.1 mm\n- Alivios termicos en pads conectados a GND\n\n- Acabado superficial HASL (con plomo)\n- Fabricante de Referencia: JLCPCB"
-		(at 190.5 93.5 0)
-		(layer "Dwgs.User")
+		(at 189.5 96 0)
+		(layer "Cmts.User")
 		(uuid "ff7e2bfa-ca68-407b-b2e4-07f1cd7089fa")
 		(effects
 			(font
