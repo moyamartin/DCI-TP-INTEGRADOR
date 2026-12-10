@@ -5611,7 +5611,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3V3 LED"
+		(property "Value" "GREEN"
 			(at 223.52 82.8674 90)
 			(effects
 				(font
@@ -6349,7 +6349,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "5V LED"
+		(property "Value" "RED"
 			(at 236.22 82.8674 90)
 			(effects
 				(font
